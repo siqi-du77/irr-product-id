@@ -1,0 +1,1222 @@
+{
+  "data_version": "data_full_v1",
+  "created_utc": "2026-11-02T08:26:38+00:00",
+  "source": {
+    "repo": "McAuley-Lab/Amazon-Reviews-2023",
+    "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+    "meta_files": [
+      "raw_meta_Electronics/full-00000-of-00010.parquet",
+      "raw_meta_Electronics/full-00001-of-00010.parquet",
+      "raw_meta_Electronics/full-00002-of-00010.parquet",
+      "raw_meta_Electronics/full-00003-of-00010.parquet",
+      "raw_meta_Electronics/full-00004-of-00010.parquet",
+      "raw_meta_Electronics/full-00005-of-00010.parquet",
+      "raw_meta_Electronics/full-00006-of-00010.parquet",
+      "raw_meta_Electronics/full-00007-of-00010.parquet",
+      "raw_meta_Electronics/full-00008-of-00010.parquet",
+      "raw_meta_Electronics/full-00009-of-00010.parquet"
+    ],
+    "review_file": "raw/review_categories/Electronics.jsonl"
+  },
+  "mode": "full",
+  "config": {
+    "seed": 20261030,
+    "target_products": 4800,
+    "download_buffer": 1.25,
+    "review_scan_rows": null,
+    "reference_images_per_product": 3,
+    "min_review_images": 2,
+    "max_review_images": 4,
+    "max_catalog_queries": 3,
+    "min_group_size": 2,
+    "max_group_size": 15,
+    "max_type_share": 0.25,
+    "same_series_share": 0.4,
+    "min_image_side": 200,
+    "max_image_side": 1024,
+    "phash_threshold": 8,
+    "download_workers": 8,
+    "download_retries": 2,
+    "review_scan_reconnects": 20,
+    "clip_model": "openai/clip-vit-base-patch16",
+    "label_import_versions": [
+      "data_v4",
+      "data_v5",
+      "data_v6",
+      "data_v7"
+    ],
+    "label_n_per_source": 100,
+    "label_bins": 10,
+    "min_labels_per_source": 40,
+    "max_wrong_removal": 0.05,
+    "filter_method": "auto",
+    "probe_l2": 1.0,
+    "cv_folds": 5,
+    "allow_default_threshold": false,
+    "use_llm_aliases": true,
+    "alias_llm_model": "gemini-3.5-flash",
+    "alias_llm_workers": 8,
+    "alias_llm_retries": 6,
+    "allow_llm_failures": false,
+    "split": [
+      0.7,
+      0.1,
+      0.2
+    ],
+    "audit_n": 50,
+    "audit_questions": [
+      "label_correct",
+      "queries_show_product",
+      "brand_evidence",
+      "model_text_evidence",
+      "filter_check"
+    ],
+    "audit_history_versions": [
+      "data_v2",
+      "data_v3",
+      "data_v4",
+      "data_v5",
+      "data_v6"
+    ]
+  },
+  "type_rules": {
+    "headphones": [
+      "Headphones & Earbuds"
+    ],
+    "mouse": [
+      "Mice"
+    ],
+    "keyboard": [
+      "Keyboards"
+    ],
+    "portable_speaker": [
+      "Portable Bluetooth Speakers"
+    ],
+    "soundbar": [
+      "Sound Bars"
+    ],
+    "computer_speaker": [
+      "Computer Speakers"
+    ],
+    "smartwatch": [
+      "Smartwatches"
+    ],
+    "monitor": [
+      "Monitors"
+    ],
+    "television": [
+      "Televisions"
+    ],
+    "laptop": [
+      "Laptops"
+    ],
+    "tablet": [
+      "Tablets"
+    ],
+    "webcam": [
+      "Webcams"
+    ],
+    "router": [
+      "Routers"
+    ],
+    "security_camera": [
+      "Surveillance Cameras"
+    ],
+    "dash_cam": [
+      "On-Dash Cameras"
+    ],
+    "camcorder": [
+      "Camcorders"
+    ],
+    "action_camera": [
+      "Sports & Action Video Cameras"
+    ],
+    "digital_camera": [
+      "Digital Cameras"
+    ],
+    "camera_lens": [
+      "Camera Lenses"
+    ],
+    "usb_flash_drive": [
+      "USB Flash Drives"
+    ],
+    "memory_card": [
+      "Memory Cards"
+    ],
+    "ssd": [
+      "Internal Solid State Drives",
+      "External Solid State Drives"
+    ],
+    "hard_drive": [
+      "Internal Hard Drives",
+      "External Hard Drives"
+    ],
+    "projector": [
+      "Video Projectors"
+    ],
+    "turntable": [
+      "Turntables"
+    ],
+    "graphics_tablet": [
+      "Graphics Tablets"
+    ],
+    "two_way_radio": [
+      "Two-Way Radios"
+    ],
+    "streaming_player": [
+      "Streaming Media Players"
+    ],
+    "graphics_card": [
+      "Graphics Cards"
+    ],
+    "ebook_reader": [
+      "eBook Readers"
+    ],
+    "microphone": [
+      "Microphones",
+      "Computer Microphones"
+    ],
+    "computer_headset": [
+      "Computer Headsets"
+    ],
+    "gps_unit": [
+      "Handheld GPS Units",
+      "Running GPS Units",
+      "Vehicle GPS"
+    ],
+    "instant_camera": [
+      "Instant Cameras"
+    ]
+  },
+  "rules_signature": "f5fa83695d",
+  "build": {
+    "metadata_funnel": {
+      "rows": 1610012,
+      "type_not_in_whitelist": 1332549,
+      "title_excluded": 30714,
+      "no_explicit_brand": 35896,
+      "brand_not_in_title": 43575,
+      "no_valid_model": 58198,
+      "model_not_in_title": 47261,
+      "no_catalog_image": 0,
+      "duplicate_parent_asin": 0,
+      "singleton_group": 3043,
+      "accepted": 58776
+    },
+    "review_scan": {
+      "rows_scanned": 43886944,
+      "reached_eof": true,
+      "candidates_with_review_images": 17357
+    },
+    "feasibility": {
+      "available_products": 6092,
+      "needed_products": 6000,
+      "series_available": 3716,
+      "series_needed": 2400,
+      "rows_scanned": 43886944,
+      "suggested_review_scan_rows": null
+    },
+    "selection_and_filtering": {
+      "products_downloaded": 6003,
+      "document_set_aside:catalog": 98,
+      "document_set_aside:review": 473,
+      "download_failed_catalog:too_small": 273,
+      "download_failed_reference:too_small": 317,
+      "download_failed_review:http_404": 257,
+      "download_failed_review:too_small": 236,
+      "filtered_document:reference": 39,
+      "filtered_other:catalog": 1094,
+      "filtered_other:reference": 643,
+      "filtered_other:review": 5498,
+      "product_dropped_group_too_small": 75,
+      "product_dropped_main_image_duplicate": 662,
+      "product_dropped_main_image_failed": 97,
+      "product_dropped_no_review_image": 320,
+      "product_unused_buffer": 42,
+      "query_dropped_duplicate_in_product": 232,
+      "query_dropped_near_reference": 604,
+      "reference_dropped_duplicate_in_product": 125,
+      "reference_dropped_near_other_product": 553,
+      "products_final": 4807
+    },
+    "unused_images_removed": 21252
+  },
+  "image_filter": {
+    "labels_imported": {
+      "data_v4:other": 96,
+      "data_v4:document": 7,
+      "data_v4:product": 86,
+      "data_v4:packaging": 8,
+      "data_v4:unsure": 3
+    },
+    "labels_new": {
+      "other": 88,
+      "product": 94,
+      "document": 6,
+      "packaging": 6,
+      "unsure": 6
+    },
+    "labels_used": {
+      "review": {
+        "n": 194,
+        "positive": 70,
+        "negative": 124,
+        "train_only": 0
+      },
+      "catalog": {
+        "n": 197,
+        "positive": 124,
+        "negative": 73,
+        "train_only": 0
+      }
+    },
+    "bin_coverage": {
+      "review": 1.0,
+      "catalog": 1.0
+    },
+    "filters": {
+      "review": {
+        "method": "zero_shot",
+        "threshold": 0.6,
+        "results": {
+          "zero_shot": {
+            "threshold": 0.6,
+            "feasible": true,
+            "wrong_removal": 0.045,
+            "missed": 0.63,
+            "wrong_removal_unweighted": 0.329,
+            "missed_unweighted": 0.355,
+            "auc": 0.831,
+            "grid": [
+              {
+                "threshold": 0.01,
+                "wrong_removal": 0.0,
+                "missed": 1.0,
+                "wrong_removal_unweighted": 0.0,
+                "missed_unweighted": 1.0
+              },
+              {
+                "threshold": 0.02,
+                "wrong_removal": 0.0,
+                "missed": 0.978,
+                "wrong_removal_unweighted": 0.0,
+                "missed_unweighted": 0.984
+              },
+              {
+                "threshold": 0.03,
+                "wrong_removal": 0.0,
+                "missed": 0.957,
+                "wrong_removal_unweighted": 0.0,
+                "missed_unweighted": 0.968
+              },
+              {
+                "threshold": 0.04,
+                "wrong_removal": 0.0,
+                "missed": 0.924,
+                "wrong_removal_unweighted": 0.0,
+                "missed_unweighted": 0.944
+              },
+              {
+                "threshold": 0.05,
+                "wrong_removal": 0.0,
+                "missed": 0.892,
+                "wrong_removal_unweighted": 0.0,
+                "missed_unweighted": 0.919
+              },
+              {
+                "threshold": 0.1,
+                "wrong_removal": 0.007,
+                "missed": 0.794,
+                "wrong_removal_unweighted": 0.014,
+                "missed_unweighted": 0.847
+              },
+              {
+                "threshold": 0.15,
+                "wrong_removal": 0.015,
+                "missed": 0.757,
+                "wrong_removal_unweighted": 0.071,
+                "missed_unweighted": 0.75
+              },
+              {
+                "threshold": 0.2,
+                "wrong_removal": 0.017,
+                "missed": 0.747,
+                "wrong_removal_unweighted": 0.086,
+                "missed_unweighted": 0.726
+              },
+              {
+                "threshold": 0.25,
+                "wrong_removal": 0.019,
+                "missed": 0.722,
+                "wrong_removal_unweighted": 0.1,
+                "missed_unweighted": 0.653
+              },
+              {
+                "threshold": 0.3,
+                "wrong_removal": 0.02,
+                "missed": 0.708,
+                "wrong_removal_unweighted": 0.114,
+                "missed_unweighted": 0.613
+              },
+              {
+                "threshold": 0.35,
+                "wrong_removal": 0.025,
+                "missed": 0.696,
+                "wrong_removal_unweighted": 0.157,
+                "missed_unweighted": 0.573
+              },
+              {
+                "threshold": 0.4,
+                "wrong_removal": 0.03,
+                "missed": 0.686,
+                "wrong_removal_unweighted": 0.2,
+                "missed_unweighted": 0.54
+              },
+              {
+                "threshold": 0.45,
+                "wrong_removal": 0.036,
+                "missed": 0.67,
+                "wrong_removal_unweighted": 0.243,
+                "missed_unweighted": 0.5
+              },
+              {
+                "threshold": 0.5,
+                "wrong_removal": 0.04,
+                "missed": 0.661,
+                "wrong_removal_unweighted": 0.271,
+                "missed_unweighted": 0.476
+              },
+              {
+                "threshold": 0.55,
+                "wrong_removal": 0.044,
+                "missed": 0.657,
+                "wrong_removal_unweighted": 0.314,
+                "missed_unweighted": 0.46
+              },
+              {
+                "threshold": 0.6,
+                "wrong_removal": 0.045,
+                "missed": 0.63,
+                "wrong_removal_unweighted": 0.329,
+                "missed_unweighted": 0.355
+              },
+              {
+                "threshold": 0.65,
+                "wrong_removal": 0.057,
+                "missed": 0.622,
+                "wrong_removal_unweighted": 0.4,
+                "missed_unweighted": 0.339
+              },
+              {
+                "threshold": 0.7,
+                "wrong_removal": 0.064,
+                "missed": 0.607,
+                "wrong_removal_unweighted": 0.443,
+                "missed_unweighted": 0.306
+              },
+              {
+                "threshold": 0.75,
+                "wrong_removal": 0.064,
+                "missed": 0.576,
+                "wrong_removal_unweighted": 0.443,
+                "missed_unweighted": 0.25
+              },
+              {
+                "threshold": 0.8,
+                "wrong_removal": 0.07,
+                "missed": 0.539,
+                "wrong_removal_unweighted": 0.471,
+                "missed_unweighted": 0.185
+              },
+              {
+                "threshold": 0.85,
+                "wrong_removal": 0.074,
+                "missed": 0.497,
+                "wrong_removal_unweighted": 0.486,
+                "missed_unweighted": 0.137
+              },
+              {
+                "threshold": 0.9,
+                "wrong_removal": 0.092,
+                "missed": 0.448,
+                "wrong_removal_unweighted": 0.543,
+                "missed_unweighted": 0.081
+              },
+              {
+                "threshold": 0.95,
+                "wrong_removal": 0.177,
+                "missed": 0.403,
+                "wrong_removal_unweighted": 0.586,
+                "missed_unweighted": 0.073
+              },
+              {
+                "threshold": 0.97,
+                "wrong_removal": 0.205,
+                "missed": 0.358,
+                "wrong_removal_unweighted": 0.6,
+                "missed_unweighted": 0.065
+              },
+              {
+                "threshold": 0.99,
+                "wrong_removal": 0.319,
+                "missed": 0.134,
+                "wrong_removal_unweighted": 0.657,
+                "missed_unweighted": 0.024
+              }
+            ]
+          },
+          "probe": {
+            "threshold": 0.02,
+            "feasible": true,
+            "wrong_removal": 0.039,
+            "missed": 0.535,
+            "wrong_removal_unweighted": 0.071,
+            "missed_unweighted": 0.516,
+            "auc": 0.815,
+            "grid": [
+              {
+                "threshold": 0.01,
+                "wrong_removal": 0.037,
+                "missed": 0.582,
+                "wrong_removal_unweighted": 0.057,
+                "missed_unweighted": 0.532
+              },
+              {
+                "threshold": 0.02,
+                "wrong_removal": 0.039,
+                "missed": 0.535,
+                "wrong_removal_unweighted": 0.071,
+                "missed_unweighted": 0.516
+              },
+              {
+                "threshold": 0.03,
+                "wrong_removal": 0.072,
+                "missed": 0.499,
+                "wrong_removal_unweighted": 0.114,
+                "missed_unweighted": 0.444
+              },
+              {
+                "threshold": 0.04,
+                "wrong_removal": 0.078,
+                "missed": 0.486,
+                "wrong_removal_unweighted": 0.143,
+                "missed_unweighted": 0.419
+              },
+              {
+                "threshold": 0.05,
+                "wrong_removal": 0.078,
+                "missed": 0.458,
+                "wrong_removal_unweighted": 0.143,
+                "missed_unweighted": 0.379
+              },
+              {
+                "threshold": 0.1,
+                "wrong_removal": 0.106,
+                "missed": 0.363,
+                "wrong_removal_unweighted": 0.157,
+                "missed_unweighted": 0.315
+              },
+              {
+                "threshold": 0.15,
+                "wrong_removal": 0.136,
+                "missed": 0.349,
+                "wrong_removal_unweighted": 0.186,
+                "missed_unweighted": 0.298
+              },
+              {
+                "threshold": 0.2,
+                "wrong_removal": 0.136,
+                "missed": 0.323,
+                "wrong_removal_unweighted": 0.186,
+                "missed_unweighted": 0.242
+              },
+              {
+                "threshold": 0.25,
+                "wrong_removal": 0.136,
+                "missed": 0.323,
+                "wrong_removal_unweighted": 0.186,
+                "missed_unweighted": 0.242
+              },
+              {
+                "threshold": 0.3,
+                "wrong_removal": 0.164,
+                "missed": 0.32,
+                "wrong_removal_unweighted": 0.2,
+                "missed_unweighted": 0.234
+              },
+              {
+                "threshold": 0.35,
+                "wrong_removal": 0.166,
+                "missed": 0.307,
+                "wrong_removal_unweighted": 0.214,
+                "missed_unweighted": 0.202
+              },
+              {
+                "threshold": 0.4,
+                "wrong_removal": 0.197,
+                "missed": 0.301,
+                "wrong_removal_unweighted": 0.243,
+                "missed_unweighted": 0.185
+              },
+              {
+                "threshold": 0.45,
+                "wrong_removal": 0.254,
+                "missed": 0.299,
+                "wrong_removal_unweighted": 0.271,
+                "missed_unweighted": 0.177
+              },
+              {
+                "threshold": 0.5,
+                "wrong_removal": 0.282,
+                "missed": 0.294,
+                "wrong_removal_unweighted": 0.286,
+                "missed_unweighted": 0.161
+              },
+              {
+                "threshold": 0.55,
+                "wrong_removal": 0.291,
+                "missed": 0.289,
+                "wrong_removal_unweighted": 0.329,
+                "missed_unweighted": 0.153
+              },
+              {
+                "threshold": 0.6,
+                "wrong_removal": 0.348,
+                "missed": 0.286,
+                "wrong_removal_unweighted": 0.357,
+                "missed_unweighted": 0.145
+              },
+              {
+                "threshold": 0.65,
+                "wrong_removal": 0.348,
+                "missed": 0.271,
+                "wrong_removal_unweighted": 0.357,
+                "missed_unweighted": 0.129
+              },
+              {
+                "threshold": 0.7,
+                "wrong_removal": 0.348,
+                "missed": 0.271,
+                "wrong_removal_unweighted": 0.357,
+                "missed_unweighted": 0.129
+              },
+              {
+                "threshold": 0.75,
+                "wrong_removal": 0.377,
+                "missed": 0.268,
+                "wrong_removal_unweighted": 0.386,
+                "missed_unweighted": 0.121
+              },
+              {
+                "threshold": 0.8,
+                "wrong_removal": 0.381,
+                "missed": 0.263,
+                "wrong_removal_unweighted": 0.414,
+                "missed_unweighted": 0.105
+              },
+              {
+                "threshold": 0.85,
+                "wrong_removal": 0.386,
+                "missed": 0.163,
+                "wrong_removal_unweighted": 0.443,
+                "missed_unweighted": 0.073
+              },
+              {
+                "threshold": 0.9,
+                "wrong_removal": 0.422,
+                "missed": 0.159,
+                "wrong_removal_unweighted": 0.514,
+                "missed_unweighted": 0.065
+              },
+              {
+                "threshold": 0.95,
+                "wrong_removal": 0.483,
+                "missed": 0.114,
+                "wrong_removal_unweighted": 0.557,
+                "missed_unweighted": 0.056
+              },
+              {
+                "threshold": 0.97,
+                "wrong_removal": 0.542,
+                "missed": 0.11,
+                "wrong_removal_unweighted": 0.6,
+                "missed_unweighted": 0.048
+              },
+              {
+                "threshold": 0.99,
+                "wrong_removal": 0.612,
+                "missed": 0.056,
+                "wrong_removal_unweighted": 0.7,
+                "missed_unweighted": 0.024
+              }
+            ]
+          }
+        }
+      },
+      "catalog": {
+        "method": "probe",
+        "threshold": 0.02,
+        "results": {
+          "zero_shot": {
+            "threshold": 0.25,
+            "feasible": true,
+            "wrong_removal": 0.047,
+            "missed": 0.804,
+            "wrong_removal_unweighted": 0.21,
+            "missed_unweighted": 0.712,
+            "auc": 0.701,
+            "grid": [
+              {
+                "threshold": 0.01,
+                "wrong_removal": 0.003,
+                "missed": 0.952,
+                "wrong_removal_unweighted": 0.008,
+                "missed_unweighted": 0.945
+              },
+              {
+                "threshold": 0.02,
+                "wrong_removal": 0.003,
+                "missed": 0.904,
+                "wrong_removal_unweighted": 0.008,
+                "missed_unweighted": 0.89
+              },
+              {
+                "threshold": 0.03,
+                "wrong_removal": 0.006,
+                "missed": 0.88,
+                "wrong_removal_unweighted": 0.016,
+                "missed_unweighted": 0.863
+              },
+              {
+                "threshold": 0.04,
+                "wrong_removal": 0.009,
+                "missed": 0.88,
+                "wrong_removal_unweighted": 0.024,
+                "missed_unweighted": 0.863
+              },
+              {
+                "threshold": 0.05,
+                "wrong_removal": 0.013,
+                "missed": 0.868,
+                "wrong_removal_unweighted": 0.032,
+                "missed_unweighted": 0.849
+              },
+              {
+                "threshold": 0.1,
+                "wrong_removal": 0.022,
+                "missed": 0.844,
+                "wrong_removal_unweighted": 0.056,
+                "missed_unweighted": 0.822
+              },
+              {
+                "threshold": 0.15,
+                "wrong_removal": 0.031,
+                "missed": 0.813,
+                "wrong_removal_unweighted": 0.113,
+                "missed_unweighted": 0.74
+              },
+              {
+                "threshold": 0.2,
+                "wrong_removal": 0.039,
+                "missed": 0.808,
+                "wrong_removal_unweighted": 0.161,
+                "missed_unweighted": 0.726
+              },
+              {
+                "threshold": 0.25,
+                "wrong_removal": 0.047,
+                "missed": 0.804,
+                "wrong_removal_unweighted": 0.21,
+                "missed_unweighted": 0.712
+              },
+              {
+                "threshold": 0.3,
+                "wrong_removal": 0.056,
+                "missed": 0.78,
+                "wrong_removal_unweighted": 0.266,
+                "missed_unweighted": 0.644
+              },
+              {
+                "threshold": 0.35,
+                "wrong_removal": 0.062,
+                "missed": 0.751,
+                "wrong_removal_unweighted": 0.298,
+                "missed_unweighted": 0.575
+              },
+              {
+                "threshold": 0.4,
+                "wrong_removal": 0.065,
+                "missed": 0.727,
+                "wrong_removal_unweighted": 0.315,
+                "missed_unweighted": 0.521
+              },
+              {
+                "threshold": 0.45,
+                "wrong_removal": 0.078,
+                "missed": 0.722,
+                "wrong_removal_unweighted": 0.395,
+                "missed_unweighted": 0.507
+              },
+              {
+                "threshold": 0.5,
+                "wrong_removal": 0.083,
+                "missed": 0.697,
+                "wrong_removal_unweighted": 0.427,
+                "missed_unweighted": 0.438
+              },
+              {
+                "threshold": 0.55,
+                "wrong_removal": 0.092,
+                "missed": 0.68,
+                "wrong_removal_unweighted": 0.476,
+                "missed_unweighted": 0.397
+              },
+              {
+                "threshold": 0.6,
+                "wrong_removal": 0.098,
+                "missed": 0.64,
+                "wrong_removal_unweighted": 0.508,
+                "missed_unweighted": 0.301
+              },
+              {
+                "threshold": 0.65,
+                "wrong_removal": 0.115,
+                "missed": 0.611,
+                "wrong_removal_unweighted": 0.581,
+                "missed_unweighted": 0.247
+              },
+              {
+                "threshold": 0.7,
+                "wrong_removal": 0.125,
+                "missed": 0.596,
+                "wrong_removal_unweighted": 0.621,
+                "missed_unweighted": 0.219
+              },
+              {
+                "threshold": 0.75,
+                "wrong_removal": 0.14,
+                "missed": 0.567,
+                "wrong_removal_unweighted": 0.669,
+                "missed_unweighted": 0.178
+              },
+              {
+                "threshold": 0.8,
+                "wrong_removal": 0.158,
+                "missed": 0.538,
+                "wrong_removal_unweighted": 0.726,
+                "missed_unweighted": 0.137
+              },
+              {
+                "threshold": 0.85,
+                "wrong_removal": 0.186,
+                "missed": 0.447,
+                "wrong_removal_unweighted": 0.782,
+                "missed_unweighted": 0.055
+              },
+              {
+                "threshold": 0.9,
+                "wrong_removal": 0.209,
+                "missed": 0.432,
+                "wrong_removal_unweighted": 0.831,
+                "missed_unweighted": 0.041
+              },
+              {
+                "threshold": 0.95,
+                "wrong_removal": 0.285,
+                "missed": 0.432,
+                "wrong_removal_unweighted": 0.847,
+                "missed_unweighted": 0.041
+              },
+              {
+                "threshold": 0.97,
+                "wrong_removal": 0.36,
+                "missed": 0.432,
+                "wrong_removal_unweighted": 0.863,
+                "missed_unweighted": 0.041
+              },
+              {
+                "threshold": 0.99,
+                "wrong_removal": 0.473,
+                "missed": 0.144,
+                "wrong_removal_unweighted": 0.887,
+                "missed_unweighted": 0.014
+              }
+            ]
+          },
+          "probe": {
+            "threshold": 0.02,
+            "feasible": true,
+            "wrong_removal": 0.047,
+            "missed": 0.759,
+            "wrong_removal_unweighted": 0.048,
+            "missed_unweighted": 0.603,
+            "auc": 0.882,
+            "grid": [
+              {
+                "threshold": 0.01,
+                "wrong_removal": 0.044,
+                "missed": 0.822,
+                "wrong_removal_unweighted": 0.032,
+                "missed_unweighted": 0.699
+              },
+              {
+                "threshold": 0.02,
+                "wrong_removal": 0.047,
+                "missed": 0.759,
+                "wrong_removal_unweighted": 0.048,
+                "missed_unweighted": 0.603
+              },
+              {
+                "threshold": 0.03,
+                "wrong_removal": 0.059,
+                "missed": 0.732,
+                "wrong_removal_unweighted": 0.081,
+                "missed_unweighted": 0.548
+              },
+              {
+                "threshold": 0.04,
+                "wrong_removal": 0.064,
+                "missed": 0.726,
+                "wrong_removal_unweighted": 0.097,
+                "missed_unweighted": 0.534
+              },
+              {
+                "threshold": 0.05,
+                "wrong_removal": 0.064,
+                "missed": 0.702,
+                "wrong_removal_unweighted": 0.097,
+                "missed_unweighted": 0.507
+              },
+              {
+                "threshold": 0.1,
+                "wrong_removal": 0.066,
+                "missed": 0.68,
+                "wrong_removal_unweighted": 0.105,
+                "missed_unweighted": 0.466
+              },
+              {
+                "threshold": 0.15,
+                "wrong_removal": 0.066,
+                "missed": 0.661,
+                "wrong_removal_unweighted": 0.105,
+                "missed_unweighted": 0.438
+              },
+              {
+                "threshold": 0.2,
+                "wrong_removal": 0.071,
+                "missed": 0.656,
+                "wrong_removal_unweighted": 0.129,
+                "missed_unweighted": 0.425
+              },
+              {
+                "threshold": 0.25,
+                "wrong_removal": 0.075,
+                "missed": 0.64,
+                "wrong_removal_unweighted": 0.137,
+                "missed_unweighted": 0.397
+              },
+              {
+                "threshold": 0.3,
+                "wrong_removal": 0.076,
+                "missed": 0.64,
+                "wrong_removal_unweighted": 0.145,
+                "missed_unweighted": 0.397
+              },
+              {
+                "threshold": 0.35,
+                "wrong_removal": 0.078,
+                "missed": 0.628,
+                "wrong_removal_unweighted": 0.153,
+                "missed_unweighted": 0.384
+              },
+              {
+                "threshold": 0.4,
+                "wrong_removal": 0.078,
+                "missed": 0.622,
+                "wrong_removal_unweighted": 0.153,
+                "missed_unweighted": 0.37
+              },
+              {
+                "threshold": 0.45,
+                "wrong_removal": 0.081,
+                "missed": 0.618,
+                "wrong_removal_unweighted": 0.161,
+                "missed_unweighted": 0.356
+              },
+              {
+                "threshold": 0.5,
+                "wrong_removal": 0.081,
+                "missed": 0.613,
+                "wrong_removal_unweighted": 0.161,
+                "missed_unweighted": 0.342
+              },
+              {
+                "threshold": 0.55,
+                "wrong_removal": 0.082,
+                "missed": 0.613,
+                "wrong_removal_unweighted": 0.169,
+                "missed_unweighted": 0.342
+              },
+              {
+                "threshold": 0.6,
+                "wrong_removal": 0.085,
+                "missed": 0.446,
+                "wrong_removal_unweighted": 0.177,
+                "missed_unweighted": 0.288
+              },
+              {
+                "threshold": 0.65,
+                "wrong_removal": 0.094,
+                "missed": 0.441,
+                "wrong_removal_unweighted": 0.218,
+                "missed_unweighted": 0.274
+              },
+              {
+                "threshold": 0.7,
+                "wrong_removal": 0.096,
+                "missed": 0.429,
+                "wrong_removal_unweighted": 0.226,
+                "missed_unweighted": 0.26
+              },
+              {
+                "threshold": 0.75,
+                "wrong_removal": 0.101,
+                "missed": 0.418,
+                "wrong_removal_unweighted": 0.25,
+                "missed_unweighted": 0.233
+              },
+              {
+                "threshold": 0.8,
+                "wrong_removal": 0.107,
+                "missed": 0.269,
+                "wrong_removal_unweighted": 0.274,
+                "missed_unweighted": 0.205
+              },
+              {
+                "threshold": 0.85,
+                "wrong_removal": 0.151,
+                "missed": 0.259,
+                "wrong_removal_unweighted": 0.306,
+                "missed_unweighted": 0.192
+              },
+              {
+                "threshold": 0.9,
+                "wrong_removal": 0.163,
+                "missed": 0.116,
+                "wrong_removal_unweighted": 0.347,
+                "missed_unweighted": 0.178
+              },
+              {
+                "threshold": 0.95,
+                "wrong_removal": 0.251,
+                "missed": 0.098,
+                "wrong_removal_unweighted": 0.427,
+                "missed_unweighted": 0.151
+              },
+              {
+                "threshold": 0.97,
+                "wrong_removal": 0.26,
+                "missed": 0.077,
+                "wrong_removal_unweighted": 0.46,
+                "missed_unweighted": 0.123
+              },
+              {
+                "threshold": 0.99,
+                "wrong_removal": 0.305,
+                "missed": 0.06,
+                "wrong_removal_unweighted": 0.492,
+                "missed_unweighted": 0.096
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "aliases": {
+    "llm+rules": 4807,
+    "with_series": 2390,
+    "with_base_model": 4789,
+    "llm_rejected_strings": 47
+  },
+  "public_release": {
+    "description": "The release retains catalog references and review queries only. Product metadata, splits, labels, and the retained image records are unchanged. Build and verification statistics refer to the original construction process.",
+    "retained_image_records": {
+      "reference_images": 12279,
+      "query_images_review": 16494
+    },
+    "omitted_image_records": {
+      "query_images_catalog": 9543,
+      "filtered_images": 4671,
+      "document_images": 461
+    },
+    "distinct_retained_urls": 28737
+  },
+  "files_sha256": {
+    "products.jsonl": "44109b438e7b3bdc21fb40bd612d50af4924c591e0c532b3135a0260189989bc",
+    "image_labels.jsonl": "6a342f911f5741c5c28a9e2970057b55f567541d0a14cf0e30876c8c5ea32f5c",
+    "audit.jsonl": "71bbc803226bd70af971fd5f9548df6743daec7cfa6e5f971b6aaac796929285",
+    "audit_image_labels.jsonl": "86651c96d8743e40931a3d8c45a5f4aa28c7812ff971bf5f87d3f013e7a69206"
+  },
+  "verification": {
+    "verdict": "PASS",
+    "checks": [
+      {
+        "check": "规则在每个商品上成立",
+        "value": "4807/4807",
+        "status": "PASS",
+        "rule": "= 100%"
+      },
+      {
+        "check": "图片文件齐全",
+        "value": "缺 0 张",
+        "status": "PASS",
+        "rule": "= 0"
+      },
+      {
+        "check": "查询图与参考图近重复",
+        "value": 0,
+        "status": "PASS",
+        "rule": "= 0"
+      },
+      {
+        "check": "不同商品的参考图近重复",
+        "value": 0,
+        "status": "PASS",
+        "rule": "= 0"
+      },
+      {
+        "check": "商品数达到目标",
+        "value": "4807/4800",
+        "status": "PASS",
+        "rule": ">= 90%"
+      },
+      {
+        "check": "单一类型占比",
+        "value": "headphones 21%",
+        "status": "PASS",
+        "rule": "<= 25%（容差 5%）"
+      },
+      {
+        "check": "同系列提示商品占比",
+        "value": "2639/4807 = 55%",
+        "status": "PASS",
+        "rule": ">= 32%（目标 40%）"
+      },
+      {
+        "check": "每个商品平均评论图数",
+        "value": "3.4",
+        "status": "PASS",
+        "rule": ">= 2.0"
+      },
+      {
+        "check": "商品不跨划分",
+        "value": "无重复商品",
+        "status": "PASS",
+        "rule": "每个商品只出现一次"
+      },
+      {
+        "check": "图片过滤器由标注确定（review）",
+        "value": "zero_shot，阈值 0.6，加权误删 4.5%，加权漏删 63.0%（正例 70，负例 124）",
+        "status": "PASS",
+        "rule": "有效标注 >= 40 且加权误删率 <= 5%"
+      },
+      {
+        "check": "图片过滤器由标注确定（catalog）",
+        "value": "probe，阈值 0.02，加权误删 4.7%，加权漏删 75.9%（正例 124，负例 73）",
+        "status": "PASS",
+        "rule": "有效标注 >= 40 且加权误删率 <= 5%"
+      },
+      {
+        "check": "人工抽查完成",
+        "value": "50/50",
+        "status": "PASS",
+        "rule": "全部完成"
+      },
+      {
+        "check": "标签正确率（本轮 + 规则相同的历史版本）",
+        "value": "79/80 = 99%（95% CI 93%–100%）",
+        "status": "PASS",
+        "rule": ">= 90%"
+      },
+      {
+        "check": "查询图大部分是该商品",
+        "value": "46/50 = 92%（95% CI 81%–97%）",
+        "status": "PASS",
+        "rule": ">= 80%"
+      },
+      {
+        "check": "品牌证据可见（任一查询图）",
+        "value": "41/50 = 82%（95% CI 69%–90%）",
+        "status": "PASS",
+        "rule": ">= 60%"
+      },
+      {
+        "check": "型号文字可读（任一查询图）",
+        "value": "17/50 = 34%（95% CI 22%–48%）",
+        "status": "INFO",
+        "rule": "描述性统计，按类型见下文"
+      },
+      {
+        "check": "误删（被剔除的图中应保留的）",
+        "value": "2/50 = 4%（95% CI 1%–13%）",
+        "status": "PASS",
+        "rule": "<= 10%（按图片）"
+      },
+      {
+        "check": "有误删的商品（有剔除图的商品中）",
+        "value": "2/27",
+        "status": "INFO",
+        "rule": "描述性统计（v5 的口径）"
+      },
+      {
+        "check": "漏删（保留的查询图中应剔除的）",
+        "value": "8/268 = 3%（95% CI 2%–6%）",
+        "status": "INFO",
+        "rule": "描述性统计，按图片"
+      }
+    ],
+    "thresholds": {
+      "min_products_ratio": 0.9,
+      "min_same_series_ratio": 0.8,
+      "min_review_images_per_product": 2.0,
+      "min_label_correct": 0.9,
+      "min_queries_relevant": 0.8,
+      "min_brand_evidence": 0.6,
+      "max_wrong_removal_images": 0.1
+    },
+    "generated_utc": "2026-11-02T09:44:40+00:00"
+  },
+  "label_history": [
+    {
+      "version": "data_v2",
+      "same_rules": false,
+      "n": 30,
+      "correct": 30
+    },
+    {
+      "version": "data_v3",
+      "same_rules": false,
+      "n": 30,
+      "correct": 30
+    },
+    {
+      "version": "data_v4",
+      "same_rules": true,
+      "n": 30,
+      "correct": 30
+    },
+    {
+      "version": "data_v5",
+      "same_rules": true,
+      "n": 0,
+      "correct": 0
+    },
+    {
+      "version": "data_v6",
+      "same_rules": true,
+      "n": 0,
+      "correct": 0
+    }
+  ]
+}

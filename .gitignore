@@ -1,0 +1,42 @@
+# Python and notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environments and secrets
+.env
+*.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# OS and editors
+.DS_Store
+.vscode/
+.idea/
+
+# Downloaded images and download logs (images are not redistributed)
+data/amazon/images/
+data/amazon/download_failures.jsonl
+data/rp2k/images/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# Model, feature, and Hugging Face caches
+cache/
+.cache/
+hf_cache/
+
+# Notebook inputs and outputs if NB1030_ROOT / NB1109_ROOT point inside the repository
+/inputs/
+/outputs/
+/runs/
+/data/data_full_v1/
+/data/rp2k_v1/
+
+# Outputs of analysis/reproduce_tables.py --out reproduced
+reproduced/

@@ -1,0 +1,64 @@
+{
+ "label_version": "labels_v4",
+ "frozen_utc": "2026-11-06T08:37:53+00:00",
+ "sha256": "d59267f99aae6698074752bc099dc9a6525a2d8076e7c866561fe5d7eec7c01b",
+ "n_classes": 2388,
+ "llm_model": "gemini-3.5-flash",
+ "n_brand_pairs": 17,
+ "n_brand_pairs_pending": 0,
+ "n_audit": 100,
+ "n_audit_pending": 0,
+ "n_brand_fill": 54,
+ "n_brand_fill_pending": 0,
+ "reuse_reviews_from": "labels_v3",
+ "label_source_counts": {
+  "gemini": 2306,
+  "brand_fill": 27,
+  "rule": 1,
+  "audit_fix": 8,
+  "override": 7,
+  "rename": 39
+ },
+ "brand_merges": {
+  "乌苏": "乌苏啤酒",
+  "兰油": "玉兰油",
+  "古井贡酒": "古井",
+  "喜力": "喜力啤酒",
+  "泸州": "泸州老窖",
+  "邦德咖啡": "邦德",
+  "金威": "金威啤酒",
+  "雪花": "雪花啤酒",
+  "青邑": "青邑啤酒"
+ },
+ "brand_renames": {
+  "优酪乳": "味全",
+  "严选牧场": "味全",
+  "中粮悦活": "中粮",
+  "伴侣": "欣和",
+  "北京": "无"
+ },
+ "overrides": {
+  "北京军功二锅头": {
+   "brand": "军功"
+  },
+  "北京军功二锅头100ml": {
+   "brand": "军功"
+  },
+  "北京军功二锅头酒2L": {
+   "brand": "军功"
+  },
+  "金威塑封膜": {
+   "type": "beer"
+  },
+  "世元塑封膜": {
+   "type": "beer"
+  },
+  "世元塑封膜组合装": {
+   "type": "beer"
+  },
+  "绍兴优黄": {
+   "brand": "无"
+  }
+ },
+ "type_policy": "按商品本身分类；与原文按货架位置分类的差异主要在乳品/饮料边界（每日C 等归饮料）"
+}

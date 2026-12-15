@@ -1,0 +1,261 @@
+{
+  "a4": {
+    "template": "a photo of a {brand} product.",
+    "lambda": 2.0,
+    "grid": [
+      {
+        "template": "a photo of a {brand} product.",
+        "template_idx": 0,
+        "lambda": 0.0,
+        "recall": 0.3
+      },
+      {
+        "template": "a photo of a {brand} product.",
+        "template_idx": 0,
+        "lambda": 0.1,
+        "recall": 0.31
+      },
+      {
+        "template": "a photo of a {brand} product.",
+        "template_idx": 0,
+        "lambda": 0.2,
+        "recall": 0.324
+      },
+      {
+        "template": "a photo of a {brand} product.",
+        "template_idx": 0,
+        "lambda": 0.3,
+        "recall": 0.334
+      },
+      {
+        "template": "a photo of a {brand} product.",
+        "template_idx": 0,
+        "lambda": 0.5,
+        "recall": 0.346
+      },
+      {
+        "template": "a photo of a {brand} product.",
+        "template_idx": 0,
+        "lambda": 0.75,
+        "recall": 0.356
+      },
+      {
+        "template": "a photo of a {brand} product.",
+        "template_idx": 0,
+        "lambda": 1.0,
+        "recall": 0.36
+      },
+      {
+        "template": "a photo of a {brand} product.",
+        "template_idx": 0,
+        "lambda": 1.5,
+        "recall": 0.378
+      },
+      {
+        "template": "a photo of a {brand} product.",
+        "template_idx": 0,
+        "lambda": 2.0,
+        "recall": 0.38
+      },
+      {
+        "template": "a photo of a {brand} product.",
+        "template_idx": 0,
+        "lambda": 3.0,
+        "recall": 0.374
+      },
+      {
+        "template": "a photo of a {brand} product.",
+        "template_idx": 0,
+        "lambda": 4.0,
+        "recall": 0.36
+      },
+      {
+        "template": "a photo of a {brand} {type}.",
+        "template_idx": 1,
+        "lambda": 0.0,
+        "recall": 0.3
+      },
+      {
+        "template": "a photo of a {brand} {type}.",
+        "template_idx": 1,
+        "lambda": 0.1,
+        "recall": 0.314
+      },
+      {
+        "template": "a photo of a {brand} {type}.",
+        "template_idx": 1,
+        "lambda": 0.2,
+        "recall": 0.332
+      },
+      {
+        "template": "a photo of a {brand} {type}.",
+        "template_idx": 1,
+        "lambda": 0.3,
+        "recall": 0.332
+      },
+      {
+        "template": "a photo of a {brand} {type}.",
+        "template_idx": 1,
+        "lambda": 0.5,
+        "recall": 0.342
+      },
+      {
+        "template": "a photo of a {brand} {type}.",
+        "template_idx": 1,
+        "lambda": 0.75,
+        "recall": 0.362
+      },
+      {
+        "template": "a photo of a {brand} {type}.",
+        "template_idx": 1,
+        "lambda": 1.0,
+        "recall": 0.366
+      },
+      {
+        "template": "a photo of a {brand} {type}.",
+        "template_idx": 1,
+        "lambda": 1.5,
+        "recall": 0.374
+      },
+      {
+        "template": "a photo of a {brand} {type}.",
+        "template_idx": 1,
+        "lambda": 2.0,
+        "recall": 0.376
+      },
+      {
+        "template": "a photo of a {brand} {type}.",
+        "template_idx": 1,
+        "lambda": 3.0,
+        "recall": 0.362
+      },
+      {
+        "template": "a photo of a {brand} {type}.",
+        "template_idx": 1,
+        "lambda": 4.0,
+        "recall": 0.36
+      }
+    ]
+  },
+  "a5": {
+    "lambda1": 0.2,
+    "grid1": [
+      {
+        "lambda": 0.0,
+        "group_in_options": 0.494
+      },
+      {
+        "lambda": 0.1,
+        "group_in_options": 0.51
+      },
+      {
+        "lambda": 0.2,
+        "group_in_options": 0.514
+      },
+      {
+        "lambda": 0.3,
+        "group_in_options": 0.512
+      },
+      {
+        "lambda": 0.5,
+        "group_in_options": 0.508
+      },
+      {
+        "lambda": 0.75,
+        "group_in_options": 0.486
+      },
+      {
+        "lambda": 1.0,
+        "group_in_options": 0.482
+      },
+      {
+        "lambda": 1.5,
+        "group_in_options": 0.47
+      },
+      {
+        "lambda": 2.0,
+        "group_in_options": 0.45
+      },
+      {
+        "lambda": 3.0,
+        "group_in_options": 0.412
+      },
+      {
+        "lambda": 4.0,
+        "group_in_options": 0.376
+      }
+    ],
+    "lambda2": 1.5,
+    "grid2": [
+      {
+        "lambda": 0.0,
+        "recall": 0.3
+      },
+      {
+        "lambda": 0.1,
+        "recall": 0.308
+      },
+      {
+        "lambda": 0.2,
+        "recall": 0.324
+      },
+      {
+        "lambda": 0.3,
+        "recall": 0.334
+      },
+      {
+        "lambda": 0.5,
+        "recall": 0.346
+      },
+      {
+        "lambda": 0.75,
+        "recall": 0.352
+      },
+      {
+        "lambda": 1.0,
+        "recall": 0.358
+      },
+      {
+        "lambda": 1.5,
+        "recall": 0.37
+      },
+      {
+        "lambda": 2.0,
+        "recall": 0.368
+      },
+      {
+        "lambda": 3.0,
+        "recall": 0.344
+      },
+      {
+        "lambda": 4.0,
+        "recall": 0.334
+      }
+    ]
+  },
+  "qe_templates": [
+    "a photo of a {brand} product.",
+    "a photo of a {brand} {type}."
+  ],
+  "qe_type_template": "a photo of a {type}.",
+  "qe_lambdas": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.5,
+    0.75,
+    1.0,
+    1.5,
+    2.0,
+    3.0,
+    4.0
+  ],
+  "products_sha256": "44109b438e7b3bdc21fb40bd612d50af4924c591e0c532b3135a0260189989bc",
+  "thr_run": "calib_v2",
+  "n": 500,
+  "rule": "模板 × λ 取校准集指标最高的；打平取靠前的模板、较小的 λ",
+  "a1_group_acc": 0.606,
+  "a5_group_acc": 0.588,
+  "utc": "2026-11-24T22:14:27+00:00"
+}

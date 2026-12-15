@@ -1,0 +1,15 @@
+-r requirements-download.txt
+
+# GPU notebooks (Python 3.11+)
+torch==2.14.1
+transformers==5.26.0
+torchvision
+accelerate>=1.1.0
+matplotlib
+ipython
+ipykernel
+
+# Dataset construction notebooks
+huggingface-hub
+pyarrow
+ipywidgets
